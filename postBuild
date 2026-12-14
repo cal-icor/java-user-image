@@ -23,7 +23,6 @@ for x in \
   ms-toolsai.jupyter \
   ms-python.python \
   ms-vscode.live-server \
-  vscjava.vscode-java-pack \
   ; do
     code-server --extensions-dir ${VSCODE_EXTENSIONS} --install-extension $x
 done
