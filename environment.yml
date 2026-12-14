@@ -10,7 +10,7 @@ dependencies:
   - git==2.53.0
   - ipython==9.7.0
   - jupyter-resource-usage=1.2.0
-  - jupyterhub==5.5.2
+  - jupyterhub-base==5.5.5
   - jupyterlab==4.6.7
   - jupyter-archive==3.4.0
   - jupyter_server==2.20.0
@@ -32,7 +32,7 @@ dependencies:
 
   # data science
   - datascience==0.18.1
-  - matplotlib==3.10.3
+  - matplotlib-base==3.11.2
   - numpy==2.3.5
   - geopandas==1.1.0
   - openpyxl==3.1.5
