@@ -18,11 +18,12 @@ export VSCODE_EXTENSIONS=${CONDA_DIR}/envs/notebook/share/code-server/extensions
 mkdir -p ${VSCODE_EXTENSIONS}
 
 # This is not reproducible, and it can be difficult to version these.
-# vscjava.vscode-java-pack \
 for x in \
   ms-toolsai.jupyter \
   ms-python.python \
   ms-vscode.live-server \
+  redhat.java@1.59.0 \
+  vscjava.vscode-java-debug@0.60.0 \
   ; do
     code-server --extensions-dir ${VSCODE_EXTENSIONS} --install-extension $x
 done

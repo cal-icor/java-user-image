@@ -7,4 +7,12 @@ export PLAYWRIGHT_BROWSERS_PATH=${CONDA_DIR}
 # Set vscode proxy URI template
 export VSCODE_PROXY_URI="../proxy/absolute/{{port}}/"
 
+# Cap the Java language server heap so it fits the singleuser memory limit.
+# Only seeded when the user has no settings of their own.
+CODE_SETTINGS=${HOME}/.local/share/code-server/User/settings.json
+if [ ! -f "${CODE_SETTINGS}" ]; then
+  mkdir -p "$(dirname "${CODE_SETTINGS}")"
+  echo '{ "java.jdt.ls.vmargs": "-Xmx512m" }' > "${CODE_SETTINGS}"
+fi
+
 exec "$@"
